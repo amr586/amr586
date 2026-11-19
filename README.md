@@ -26,7 +26,10 @@
 
 
 ## 📌 About Me
-- 𝗕𝗮𝗰𝗸𝗲𝗻𝗱 𝗱𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 𝘁𝗿𝗮𝗶𝗻𝗲𝗱 𝗮𝘁 𝗜𝗘𝗘𝗘 𝗮𝗻𝗱 𝗡𝗧𝗜, 𝘀𝗸𝗶𝗹𝗹𝗲𝗱 𝗶𝗻 .𝗡𝗘𝗧, 𝗠𝗶𝗰𝗿𝗼𝘀𝗲𝗿𝘃𝗶𝗰𝗲𝘀, 𝗝𝗪𝗧, 𝗮𝗻𝗱 𝗗𝗼𝗰𝗸𝗲𝗿. 𝗘𝘅𝗽𝗲𝗿𝗶𝗲𝗻𝗰𝗲𝗱 𝗶𝗻 𝗯𝘂𝗶𝗹𝗱𝗶𝗻𝗴 𝗿𝗲𝗮𝗹-𝘄𝗼𝗿𝗹𝗱 𝗽𝗿𝗼𝗷𝗲𝗰𝘁𝘀.
+Software Engineer with 2 years of experience specialising in Node.js and .NET backend development.
+Proven track record in designing scalable, high-performance systems and leveraging AI to optimise
+workflows. Committed to building robust, maintainable solutions and driving continuous improvements in
+system performance and operational efficiency.
 
 
 
