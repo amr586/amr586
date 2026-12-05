@@ -26,10 +26,7 @@
 
 
 ## 📌 About Me
-Software Engineer with 2 years of experience specialising in Node.js and .NET backend development.
-Proven track record in designing scalable, high-performance systems and leveraging AI to optimise
-workflows. Committed to building robust, maintainable solutions and driving continuous improvements in
-system performance and operational efficiency.
+‎A software engineer has more than 3 years of diverse experience in logistics, real estate, and education. A proven track record in designing high-performance scalable systems using clean architectural principles, with continuous adaptation to advanced tools and technologies. Committed to building robust, maintainable solutions and driving continuous improvements in system performance and operational efficiency.‎
 
 
 
