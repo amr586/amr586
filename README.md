@@ -26,7 +26,7 @@
 
 
 ## 📌 About Me
-‎A software engineer has more than 3 years of diverse experience in logistics, real estate, and education. A proven track record in designing high-performance scalable systems using clean architectural principles, with continuous adaptation to advanced tools and technologies. Committed to building robust, maintainable solutions and driving continuous improvements in system performance and operational efficiency.‎
+‎Experienced software engineer with expertise in developing scalable microservices and backend systems. Proven success in enhancing user satisfaction by 80% through innovative software solutions and optimizing APIs for seamless integration and performance. Committed to delivering high-quality web applications that drive student engagement and improve logistics operations. Recognized for leadership in mentoring teams and fostering collaborative problem-solving environments.
 
 
 
